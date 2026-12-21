@@ -76,7 +76,7 @@
 						class="map wide"
 						viewBox="0 0 1440 828"
 						role="img"
-						aria-label="How this website works, drawn as a metro map. Deploy line: git push, GitHub Actions, S3. Visit line: you, CloudFront, S3, then on down this page. Counter line: you, Lambda, DynamoDB, SNS. CloudFront, S3, Lambda, DynamoDB and SNS lie inside a zone marked AWS, built with Terraform."
+						aria-label="How this website works, drawn as a metro map. Deploy line: git push, GitHub Actions, S3. Visit line: you, CloudFront, S3. Counter line: you, Lambda, DynamoDB, SNS. CloudFront, S3, Lambda, DynamoDB and SNS lie inside a zone marked AWS, built with Terraform."
 					>
 						<path
 							d="M654 516L2974.0 516.0A26.0 26.0 0 0 1 3000.0 542.0L3000.0 778.0A26.0 26.0 0 0 1 2974.0 804.0L576.8 804.0A26.0 26.0 0 0 1 558.4 796.4L537.6 775.6A26.0 26.0 0 0 1 530.0 757.2L530.0 650.8A26.0 26.0 0 0 1 537.6 632.4L654 516Z"
@@ -90,19 +90,13 @@
 								stroke="var(--d)"
 								d="M840 90L1143.5 90.0A64.0 64.0 0 0 1 1188.7 108.7L1221.3 141.3A64.0 64.0 0 0 1 1240.0 186.5L1240 640"
 							/>
-							<path class="ln v" stroke="var(--v)" d="M1350 827V2400" />
 							<path
 								class="ln c"
 								id="wc"
 								stroke="var(--c)"
 								d="M122 666L373.5 666.0A64.0 64.0 0 0 1 418.7 684.7L467.3 733.3A64.0 64.0 0 0 0 512.5 752.0L1100 752"
 							/>
-							<path
-								class="ln v"
-								id="wv"
-								stroke="var(--v)"
-								d="M122 640L1257.5 640.0A64.0 64.0 0 0 1 1302.7 658.7L1331.3 687.3A64.0 64.0 0 0 1 1350.0 732.5L1350 830"
-							/>
+							<path class="ln v" id="wv" stroke="var(--v)" d="M122 640H1240" />
 						</g>
 						<g fill="var(--bg)">
 							<rect class="train" data-l="d" x="-24" y="-5" width="48" height="10" rx="5">
@@ -124,9 +118,9 @@
 									begin="indefinite"
 									rotate="auto"
 									calcMode="spline"
-									keyTimes="0;.4;.48;1"
-									keyPoints="0;.5;.5;1"
-									keySplines=".5 0 .3 1;0 0 1 1;.5 0 .6 .8"
+									keyTimes="0;.5;.58;1"
+									keyPoints="0;.606;.606;1"
+									keySplines=".5 0 .3 1;0 0 1 1;.5 0 .3 1"
 								>
 									<mpath href="#wv" />
 								</animateMotion>
@@ -178,7 +172,7 @@
 						class="map slim"
 						viewBox="0 0 390 520"
 						role="img"
-						aria-label="How this website works, drawn as a metro map. Deploy line: git push, GitHub Actions, S3. Visit line: you, CloudFront, S3, then on down this page. Counter line: you, Lambda, DynamoDB, SNS. CloudFront, S3, Lambda, DynamoDB and SNS lie inside a zone marked AWS, built with Terraform."
+						aria-label="How this website works, drawn as a metro map. Deploy line: git push, GitHub Actions, S3. Visit line: you, CloudFront, S3. Counter line: you, Lambda, DynamoDB, SNS. CloudFront, S3, Lambda, DynamoDB and SNS lie inside a zone marked AWS, built with Terraform."
 					>
 						<path
 							d="M16 120L2980.0 120.0A20.0 20.0 0 0 1 3000.0 140.0L3000.0 342.0A20.0 20.0 0 0 1 2980.0 362.0L120.3 362.0A20.0 20.0 0 0 0 106.1 367.9L89.9 384.1A20.0 20.0 0 0 0 84.0 398.3L84.0 447.7A20.0 20.0 0 0 1 78.1 461.9L73.9 466.1A20.0 20.0 0 0 1 59.7 472.0L16 472Z"
@@ -188,14 +182,13 @@
 						<text class="zl" x="66" y="165" font-size="15">with Terraform</text>
 						<g stroke-width="18">
 							<path class="ln d" id="md" stroke="var(--d)" d="M352 432L45 432" />
-							<path class="ln v" stroke="var(--v)" d="M45 517V3000" />
 							<path
 								class="ln c"
 								id="mc"
 								stroke="var(--c)"
 								d="M45 40L155.9 40.0A34.0 34.0 0 0 1 180.0 50.0L196.0 66.0A34.0 34.0 0 0 1 206.0 90.1L206 318"
 							/>
-							<path class="ln v" id="mv" stroke="var(--v)" d="M45 40V520" />
+							<path class="ln v" id="mv" stroke="var(--v)" d="M45 40V432" />
 						</g>
 						<g fill="var(--bg)">
 							<rect class="train" data-l="d" x="-15" y="-3.5" width="30" height="7" rx="3.5">
@@ -271,15 +264,11 @@
 				</section>
 			</div>
 
-			<section id="projects" aria-labelledby="h-p">
-				<div class="head">
-					<div class="headrun"></div>
-					<div class="turn"></div>
-					<div class="in"><h2 id="h-p">Projects</h2></div>
-				</div>
-				<div class="rest">
-					<div class="lane" aria-hidden="true"></div>
+			<div class="ride">
+				<div class="lane" aria-hidden="true"><i></i></div>
+				<section class="sec" id="projects" aria-labelledby="h-p">
 					<div class="in">
+						<h2 id="h-p"><i class="halt"></i>Projects</h2>
 						<article class="p">
 							<i class="halt"></i>
 							<div class="pan">
@@ -395,10 +384,7 @@
 							</div>
 						</article>
 					</div>
-				</div>
-			</section>
-			<div class="ride">
-				<div class="lane" aria-hidden="true"><i></i></div>
+				</section>
 				<section class="sec" id="experience" aria-labelledby="h-e">
 					<div class="in">
 						<h2 id="h-e"><i class="halt"></i>Experience</h2>
