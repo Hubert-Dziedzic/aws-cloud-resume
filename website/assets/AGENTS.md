@@ -4,22 +4,20 @@
 **Generated:** 2026-12-21 · **Updated:** 2026-12-21
 
 ## Purpose
-Styles, scripts, and fonts for the site: mostly Hyperspace template files plus the site's own additions in `css/main.css` and `js/main.js`.
+Styles, script, and font for the site. All of it is hand-written except the font.
 
 ## Subdirectories
 
 | Directory | Purpose |
 |-----------|---------|
-| `css/` | Stylesheets the pages load (see `css/AGENTS.md`) |
-| `js/` | Vendored libraries and site scripts (see `js/AGENTS.md`) |
-| `sass/` | Original template Sass, out of sync with the CSS (see `sass/AGENTS.md`) |
-| `webfonts/` | Font Awesome font files (see `webfonts/AGENTS.md`) |
+| `css/` | `site.css`, loaded by every page (see `css/AGENTS.md`) |
+| `js/` | `site.js`, loaded by every page (see `js/AGENTS.md`) |
+| `fonts/` | National Park variable font and its OFL license, which must stay next to it |
 
 ## For AI Agents
 
 ### Working In This Directory
-- **Edit `css/main.css` directly.** The site's own styles exist only there, so compiling `sass/` over it would delete them.
-- File names carry no content hash. CloudFront is invalidated on deploy, but a returning visitor's browser may still hold an old copy.
+- File names carry no content hash. The deploy sets `Cache-Control` so browsers revalidate on each visit, and CloudFront is invalidated.
 
 ## Manual Notes
 
