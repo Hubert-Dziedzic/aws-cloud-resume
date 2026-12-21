@@ -40,7 +40,7 @@ A single flat root module that defines all AWS infrastructure: site hosting, DNS
 - `var.domain_name` is positional: `[0]` is the apex and hosted zone name, `[1]` is the `www` name. ACM uses only these two, so a third entry would get an alias and DNS records but no certificate coverage.
 - Do not edit `lambda_function.zip`. Terraform rebuilds it from `api/lambda_function.py` during plan or apply.
 - Lambda permissions are declared twice from one policy document: inline (`lambda_policy_attach`, the one in effect) and as the managed policy `visitor_counter_policy`, which is attached to nothing.
-- Replacing the Lambda Function URL resource changes the URL hardcoded in `website/assets/js/main.js`.
+- Replacing the Lambda Function URL resource changes the URL hardcoded in `website/assets/js/site.js`.
 
 ### Testing Requirements
 Run from the repository root:

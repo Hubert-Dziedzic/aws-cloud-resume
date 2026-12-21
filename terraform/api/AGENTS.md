@@ -21,7 +21,7 @@ Source of the `UpdateVisitorCounter` Lambda (Python 3.10), the site's only backe
 - Keep the DynamoDB `ADD` update: it is atomic, unlike a read followed by a write. The count is attribute `visits` on item `id = "views"`.
 - An SNS failure is logged but must not fail the request. A DynamoDB failure returns 500.
 - CORS headers come from the Function URL configuration. Do not add them in code, or they will be duplicated.
-- The frontend reads `data.visits`; renaming that field breaks `website/assets/js/main.js`.
+- The frontend reads `visits`; renaming that field breaks `website/assets/js/site.js`.
 
 ### Environment Variables
 
