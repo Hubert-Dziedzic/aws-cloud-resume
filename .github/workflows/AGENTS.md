@@ -16,6 +16,7 @@ Continuous deployment of the static site to S3 and CloudFront.
 
 ### Working In This Directory
 - `aws s3 sync ./website ... --delete` excludes only `AGENTS.md` files. Every other file under `website/` becomes publicly reachable, and files removed from the repo are removed from the bucket.
+- Files are uploaded with `Cache-Control: public, max-age=0, s-maxage=3600, must-revalidate`: browsers revalidate on every visit, and CloudFront keeps files for an hour or until the invalidation. Without it, returning visitors can get new HTML with an old stylesheet.
 - Changing only this workflow does not trigger it: the path filter covers `website/**`, and there is no `workflow_dispatch`.
 - Authentication is keyless. `id-token: write` is required; do not add static AWS keys.
 - The role can only list the bucket, get/put/delete its objects, and create invalidations. A step that needs more also needs a policy change in `terraform/github_oidc.tf`, applied first.
