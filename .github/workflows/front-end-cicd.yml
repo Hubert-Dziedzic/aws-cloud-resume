@@ -26,7 +26,7 @@ jobs:
       
       - name: Sync website files to S3
         run: |
-          aws s3 sync ./website s3://cloud-portfolio-bucket-hd-20026/ --delete --exclude "*AGENTS.md"
+          aws s3 sync ./website s3://cloud-portfolio-bucket-hd-20026/ --delete --exclude "*AGENTS.md" --cache-control "public, max-age=0, s-maxage=3600, must-revalidate"
 
       - name: Invalidate CloudFront cache
         run: |

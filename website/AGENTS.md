@@ -31,6 +31,7 @@ The static portfolio site, built on the HTML5 UP "Hyperspace" template. This dir
 - Pages share no templating. A change to the header, footer, or script list must be repeated in each page.
 - Section IDs in `index.html` (`intro`, `one`, `projects`, `two`, `certifications`, `three`) are targets for the sidebar, the mobile menu, and for links such as `index.html#certifications` on the hackathon pages.
 - Keep the script order: jQuery, scrollex, scrolly, browser, breakpoints, util, main.
+- `main.css?v=2` and `main.js?v=2` bypass copies that browsers stored before the deploy set `Cache-Control`. Later edits do not need a new number.
 - Each page has its own title, description, canonical URL, and Open Graph tags. Update them with the content.
 - `index.html` has two menus: `#sidebar`, and `#mobile-nav` at 736px and below.
 - The contact form posts to Formspree, not to the project's Lambda.
