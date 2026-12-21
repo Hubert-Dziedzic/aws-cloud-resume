@@ -4,31 +4,15 @@
 **Generated:** 2026-12-21 · **Updated:** 2026-12-21
 
 ## Purpose
-Browser scripts, loaded with plain `<script>` tags at the end of each page. There are no modules and no bundler.
-
-## Key Files
-
-| File | Description |
-|------|-------------|
-| `main.js` | Template behavior (breakpoints, sidebar, scroll effects, spotlights) followed by the site's visitor counter |
-| `util.js` | Template jQuery helpers: `navList`, `panel`, `placeholder`, `prioritize` |
-| `jquery.min.js` | jQuery 3.6.0 |
-| `jquery.scrollex.min.js` | Scroll enter/leave events, 0.2.1 |
-| `jquery.scrolly.min.js` | Smooth scrolling for `.scrolly` links |
-| `browser.min.js` | Browser detection, 1.0.1 |
-| `breakpoints.min.js` | JavaScript breakpoint queries, 1.0 |
+`site.js` is a plain script loaded at the end of every page. There are no modules, libraries, or bundler.
 
 ## For AI Agents
 
 ### Working In This Directory
-- Do not edit the `*.min.js` files. Site code belongs at the end of `main.js`, outside the template's jQuery wrapper.
-- The counter calls the Lambda URL hardcoded as `apiUrl`. It must match the Terraform output `lambda_api_url`.
-- **Known issue:** only `index.html` has a `.counter-number` element, but every page loads `main.js`. Other pages still send the request, which counts a visit, and then throw because `counterElement` is null. Any change to the counter should handle the missing element.
-- The scroll offset in `main.js` allows for the top bar: `#sidebar` at medium and large widths, `#mobile-nav` on small screens.
-- `breakpoints({...})` in `main.js` repeats the CSS breakpoints; keep the two consistent.
-
-### Testing Requirements
-There are no tests or linter. Serve the site on port 3000 (see `website/AGENTS.md`), then check the console, sidebar highlighting, smooth scrolling, and the counter text.
+- It marks the current section in the header, runs the trains on the hero map, positions the years diagram, and shows the visit count. The first three do nothing on pages without those elements.
+- `API_URL` must match the Terraform output `lambda_api_url`. Every page load calls it and counts as a visit.
+- The `.views` element in the footer stays hidden unless the API returns a number.
+- Animations must not run when the visitor prefers reduced motion.
 
 ## Dependencies
 

@@ -4,38 +4,16 @@
 **Generated:** 2026-12-21 · **Updated:** 2026-12-21
 
 ## Purpose
-The stylesheets loaded by every page. `main.css` is the working source, not a build artifact.
-
-## Key Files
-
-| File | Description |
-|------|-------------|
-| `main.css` | Template styles, then the site's own styles from `.projects-grid` (about line 4051) to the end |
-| `noscript.css` | Makes animated content visible when JavaScript is off |
-| `fontawesome-all.min.css` | Font Awesome Free 5.15.4, imported by `main.css`; do not edit |
-
-## Subdirectories
-
-| Directory | Purpose |
-|-----------|---------|
-| `images/` | Stylesheet background art (see `images/AGENTS.md`) |
+`site.css` is the only stylesheet. It is the working source, not a build artifact.
 
 ## For AI Agents
 
 ### Working In This Directory
-- Add new styles in the custom part at the end of `main.css`, next to related rules, rather than editing template rules.
-- The custom part covers the hero, mobile menu, projects, skills, experience and education, and certifications. It uses plain CSS with 4-space indentation and some Polish comments; the template part uses tabs.
-- Colors are literal values. Accent text is `#ffe3f0`, icons are `#ff9ecb`, and `#b74e91` is only for decoration because it is unreadable as text here. Borders and surfaces use translucent white.
-- Template breakpoints are 1680, 1280, 980, 736, 480, and 360px. Custom rules use 1280px, 980px, and 736px.
-
-### Testing Requirements
-Check the affected page at desktop, tablet, and phone widths. Shared cards such as `.project-card` and `.experience-card` also appear on `hackathon-hackyeah.html`.
-
-## Dependencies
-
-### Internal
-- `../webfonts/` - fonts referenced by `fontawesome-all.min.css`
-- `../sass/` - origin of the template part only
+- Colors are custom properties in `:root`: `--v` (visit line, also the accent), `--d` (deploy line), `--c` (counter line), `--bg`, `--zone`, `--card`, `--ink`, `--soft`. Use them instead of literal values.
+- `--w`, `--cw`, `--t`, and `--G` set the drawing width, content width, line thickness, and gutter. The lines meet only if these stay shared, so do not replace them with fixed sizes.
+- The main breakpoint is 1000px. Smaller adjustments sit at 1200/1300px, 700px, 600px, 480px, and 390px.
+- Later rules override earlier ones in places. Search the whole file for a selector before changing it.
+- Rules under `.sub` apply only to the hackathon pages.
 
 ## Manual Notes
 
