@@ -31,7 +31,7 @@ Preview a sync with `aws s3 sync ./website s3://<bucket>/ --delete --exclude "*A
 - `website/` - deployed content
 
 ### External
-- `actions/checkout@v4`, `aws-actions/configure-aws-credentials@v4`
+- `actions/checkout@v7`, `aws-actions/configure-aws-credentials@v6`
 - Repository secret `CLOUDFRONT_DISTRIBUTION_ID`
 
 ## Manual Notes
