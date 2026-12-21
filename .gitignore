@@ -97,3 +97,7 @@ terraform.tfstate.*
 *.tfvars
 crash.logaws-cloud-resume.7z
 aws-cloud-resume.7z
+
+# local only
+/cv/
+/.omc/
