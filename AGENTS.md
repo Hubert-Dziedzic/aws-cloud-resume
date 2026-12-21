@@ -36,7 +36,7 @@ Nothing links these copies, so change them together:
 |-------|-----------|
 | S3 bucket name | `terraform/variables.tf`, `.github/workflows/front-end-cicd.yml` |
 | Deploy role name | `terraform/github_oidc.tf`, `.github/workflows/front-end-cicd.yml` (full ARN) |
-| Lambda Function URL | Terraform output `lambda_api_url`, `website/assets/js/main.js` |
+| Lambda Function URL | Terraform output `lambda_api_url`, `website/assets/js/site.js` |
 | Site domains | `terraform/variables.tf`, CORS `allow_origins` in `terraform/lambda.tf` |
 | CloudFront distribution ID | Terraform output `cloudfront_distribution_id`, GitHub secret `CLOUDFRONT_DISTRIBUTION_ID` |
 
@@ -49,7 +49,7 @@ There are no automated tests. See `terraform/AGENTS.md` and `website/AGENTS.md` 
 - AWS: S3, CloudFront, Route 53, ACM, Lambda, DynamoDB, SNS, IAM
 - Terraform >= 1.10
 - GitHub Actions with OIDC authentication to AWS
-- HTML5 UP "Hyperspace" template (CCA 3.0, attribution required)
+- National Park font (SIL OFL 1.1), self-hosted in `website/assets/fonts/`
 
 ## Manual Notes
 
