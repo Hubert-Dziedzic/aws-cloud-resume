@@ -102,3 +102,5 @@ aws-cloud-resume.7z
 /cv/
 /.omc/
 **/AGENTS.md
+CLAUDE.md
+.claude/
