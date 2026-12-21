@@ -124,6 +124,10 @@
 					&&	$sidebar.length > 0)
 						return $sidebar.height();
 
+				// On small screens the sticky mobile navigation takes the sidebar's place.
+					if (breakpoints.active('<=small'))
+						return $('#mobile-nav').outerHeight() || 0;
+
 				return 0;
 
 			}

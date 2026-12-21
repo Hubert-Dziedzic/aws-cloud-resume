@@ -16,17 +16,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Configure AWS credentials via OIDC
-        uses: aws-actions/configure-aws-credentials@v4
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: arn:aws:iam::534781021538:role/GitHubActionsDeployRole
           aws-region: eu-west-3
       
       - name: Sync website files to S3
         run: |
-          aws s3 sync ./website s3://cloud-portfolio-bucket-hd-20026/ --delete
+          aws s3 sync ./website s3://cloud-portfolio-bucket-hd-20026/ --delete --exclude "*AGENTS.md"
 
       - name: Invalidate CloudFront cache
         run: |

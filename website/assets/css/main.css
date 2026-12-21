@@ -256,7 +256,7 @@ input, select, textarea {
 /* Type */
 
 	body, input, select, textarea {
-		color: rgba(255, 255, 255, 0.55);
+		color: rgba(255, 255, 255, 0.85);
 		font-family: Arial, Helvetica, sans-serif;
 		font-size: 16.5pt;
 		font-weight: normal;
@@ -2540,7 +2540,7 @@ input, select, textarea {
 		input[type="checkbox"] + label,
 		input[type="radio"] + label {
 			text-decoration: none;
-			color: rgba(255, 255, 255, 0.55);
+			color: rgba(255, 255, 255, 0.85);
 			cursor: pointer;
 			display: inline-block;
 			font-size: 1em;
@@ -2604,22 +2604,22 @@ input, select, textarea {
 	}
 
 	::-webkit-input-placeholder {
-		color: rgba(255, 255, 255, 0.35) !important;
+		color: rgba(255, 255, 255, 0.75) !important;
 		opacity: 1.0;
 	}
 
 	:-moz-placeholder {
-		color: rgba(255, 255, 255, 0.35) !important;
+		color: rgba(255, 255, 255, 0.75) !important;
 		opacity: 1.0;
 	}
 
 	::-moz-placeholder {
-		color: rgba(255, 255, 255, 0.35) !important;
+		color: rgba(255, 255, 255, 0.75) !important;
 		opacity: 1.0;
 	}
 
 	:-ms-input-placeholder {
-		color: rgba(255, 255, 255, 0.35) !important;
+		color: rgba(255, 255, 255, 0.75) !important;
 		opacity: 1.0;
 	}
 
@@ -3008,7 +3008,7 @@ input, select, textarea {
 	}
 
 	header p {
-		color: rgba(255, 255, 255, 0.35);
+		color: rgba(255, 255, 255, 0.75);
 		position: relative;
 		margin: 0 0 1.5em 0;
 	}
@@ -3550,7 +3550,7 @@ input, select, textarea {
 
 					#header > nav > ul > li a {
 						border: 0;
-						color: rgba(255, 255, 255, 0.35);
+						color: rgba(255, 255, 255, 0.75);
 						display: inline-block;
 						font-size: 0.6em;
 						font-weight: bold;
@@ -3559,7 +3559,7 @@ input, select, textarea {
 					}
 
 						#header > nav > ul > li a:hover {
-							color: rgba(255, 255, 255, 0.55);
+							color: #ffffff;
 						}
 
 						#header > nav > ul > li a.active {
@@ -3654,7 +3654,7 @@ input, select, textarea {
 
 	#footer > .inner .menu {
 		font-size: 0.8em;
-		color: rgba(255, 255, 255, 0.15);
+		color: rgba(255, 255, 255, 0.75);
 	}
 
 	#header + #wrapper + #footer > .inner {
@@ -3878,7 +3878,7 @@ input, select, textarea {
 			-ms-transition: color 0.2s ease;
 			transition: color 0.2s ease;
 			border: 0;
-			color: rgba(255, 255, 255, 0.35);
+			color: rgba(255, 255, 255, 0.75);
 			display: block;
 			font-size: 0.6em;
 			font-weight: bold;
@@ -3918,7 +3918,7 @@ input, select, textarea {
 			}
 
 			#sidebar nav a:hover {
-				color: rgba(255, 255, 255, 0.55);
+				color: #ffffff;
 			}
 
 			#sidebar nav a.active {
@@ -4084,7 +4084,7 @@ input, select, textarea {
 .project-icon {
     font-size: 2.5em;
     margin-bottom: 1em;
-    color: #b74e91;
+    color: #ff9ecb;
 }
 
 .project-tech {
@@ -4093,6 +4093,7 @@ input, select, textarea {
 
 .tech-tag {
     display: inline-block;
+    color: #ffffff;
     background: rgba(255, 255, 255, 0.1);
     padding: 0.3em 0.8em;
     border-radius: 15px;
@@ -4143,7 +4144,7 @@ input, select, textarea {
 .tech-category h3 {
     font-size: 1.2em;
     margin-bottom: 1.5em;
-    color: #b74e91;
+    color: #ffe3f0;
     text-align: center;
     border-bottom: 2px solid rgba(183, 78, 145, 0.3);
     padding-bottom: 0.5em;
@@ -4177,7 +4178,7 @@ input, select, textarea {
 
 .tech-item i {
     font-size: 2.5em;
-    color: #b74e91;
+    color: #ff9ecb;
 }
 
 .tech-item span {
@@ -4200,7 +4201,7 @@ input, select, textarea {
 
 .category-title {
     font-size: 1.3em;
-    color: #b74e91;
+    color: #ffe3f0;
     text-align: center;
     margin-bottom: 0.5em;
     padding: 0.8em;
@@ -4268,7 +4269,7 @@ input, select, textarea {
     align-items: center;
     justify-content: center;
     font-size: 1.5em;
-    color: #b74e91;
+    color: #ff9ecb;
 }
 
 .card-title h4 {
@@ -4279,14 +4280,14 @@ input, select, textarea {
 }
 
 .card-company {
-    color: rgba(255, 255, 255, 0.7);
+    color: rgba(255, 255, 255, 0.85);
     font-size: 0.9em;
     font-weight: 600;
 }
 
 .card-period {
     background: rgba(255, 255, 255, 0.1);
-    color: rgba(255, 255, 255, 0.8);
+    color: #ffffff;
     padding: 0.4em 1em;
     border-radius: 20px;
     font-size: 0.8em;
@@ -4298,7 +4299,7 @@ input, select, textarea {
 .card-description {
     margin-bottom: 1.5em;
     line-height: 1.6;
-    color: rgba(255, 255, 255, 0.8);
+    color: rgba(255, 255, 255, 0.85);
 }
 
 .card-tech {
@@ -4309,7 +4310,7 @@ input, select, textarea {
 
 .tech-pill {
     background: rgba(255, 255, 255, 0.1);
-    color: rgba(255, 255, 255, 0.9);
+    color: #ffffff;
     padding: 0.4em 1em;
     border-radius: 15px;
     font-size: 0.75em;
@@ -4416,14 +4417,14 @@ input, select, textarea {
 
 .cert-issuer {
     display: block;
-    color: #b74e91;
+    color: #ffe3f0;
     font-weight: 600;
     margin-bottom: 0.5em;
 }
 
 .cert-date {
     background: rgba(255, 255, 255, 0.1);
-    color: rgba(255, 255, 255, 0.8);
+    color: #ffffff;
     padding: 0.3em 1em;
     border-radius: 15px;
     font-size: 0.8em;
@@ -4468,4 +4469,163 @@ input, select, textarea {
 .cert-badge-small:hover {
     background: rgba(183, 78, 145, 0.3);
     transform: scale(1.05);
+}
+
+/* Hero */
+#intro .hero-role {
+    font-size: 1.75em;
+    font-weight: bold;
+    color: #ffe3f0;
+    margin-bottom: 0.5em;
+}
+
+#intro .hero-stack {
+    font-size: 1.15em;
+    color: #ffe3f0;
+    margin-bottom: 1.25em;
+}
+
+#intro .hero-lead {
+    font-size: 1.15em;
+    max-width: 38em;
+    margin-bottom: 1.75em;
+}
+
+#intro .hero-actions {
+    margin-bottom: 1.25em;
+}
+
+.hero-links,
+.hero-facts {
+    list-style: none;
+    padding: 0;
+}
+
+.hero-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em 2em;
+    margin-bottom: 2.5em;
+}
+
+.hero-links li,
+.hero-facts li {
+    padding: 0;
+}
+
+.hero-links a {
+    color: #ffffff;
+}
+
+.hero-links a:before {
+    margin-right: 0.5em;
+}
+
+.hero-facts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5em;
+    max-width: 62em;
+    margin: 0;
+    padding-top: 1.5em;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    font-size: 0.85em;
+    line-height: 1.5;
+}
+
+.hero-facts strong {
+    display: block;
+    font-size: 1.35em;
+    color: #ffffff;
+}
+
+/* Skills */
+.skill-card h3 {
+    margin-bottom: 0;
+}
+
+.skill-card h3 .icon {
+    color: #ff9ecb;
+    margin-right: 0.4em;
+}
+
+.skill-card .project-tech {
+    margin: 1em 0 0 0;
+}
+
+/* Experience details */
+.card-points {
+    margin: 0 0 1.5em 0;
+    line-height: 1.6;
+}
+
+.project-links .button.small,
+.cert-credential .button.small {
+    font-size: 0.6em;
+}
+
+/* Mobile navigation */
+#mobile-nav {
+    display: none;
+}
+
+@media screen and (max-width: 1280px) {
+    #sidebar nav ul li {
+        white-space: nowrap;
+    }
+}
+
+@media screen and (max-width: 980px) {
+    .hero-facts {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #sidebar nav ul li,
+    #sidebar nav ul li:first-child {
+        margin-left: 1.25em;
+    }
+
+    #sidebar .counter-number {
+        font-size: 0.8em;
+    }
+}
+
+@media screen and (max-width: 736px) {
+    html {
+        scroll-padding-top: 3em;
+    }
+
+    #mobile-nav {
+        display: flex;
+        justify-content: space-around;
+        position: sticky;
+        top: 0;
+        z-index: 10000;
+        background: #312450;
+    }
+
+    #mobile-nav a {
+        flex: 1;
+        border: 0;
+        color: #ffffff;
+        font-size: 0.9em;
+        font-weight: bold;
+        line-height: 3em;
+        text-align: center;
+    }
+
+    #intro .hero-role {
+        font-size: 1.4em;
+    }
+
+    #intro .hero-lead {
+        font-size: 1em;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *:before, *:after {
+        transition: none !important;
+        animation: none !important;
+    }
 }
