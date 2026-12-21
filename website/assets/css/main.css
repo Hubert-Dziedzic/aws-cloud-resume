@@ -4479,6 +4479,12 @@ input, select, textarea {
     margin-bottom: 0.5em;
 }
 
+#intro .hero-stack {
+    font-size: 1.15em;
+    color: #ffe3f0;
+    margin-bottom: 1.25em;
+}
+
 #intro .hero-lead {
     font-size: 1.15em;
     max-width: 38em;
