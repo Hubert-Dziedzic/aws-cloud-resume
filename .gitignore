@@ -101,3 +101,4 @@ aws-cloud-resume.7z
 # local only
 /cv/
 /.omc/
+**/AGENTS.md
