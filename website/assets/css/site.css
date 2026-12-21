@@ -5,6 +5,8 @@
 	font-display: swap;
 }
 :root {
+	--pad: clamp(72px, 8.6vw, 136px); /* space above and below a section */
+	--h2: clamp(46px, 7.2vw, 112px);
 	--w: min(100vw, 1680px); /* drawing width: hero map and page share one scale */
 	--cw: calc(100% - 48px); /* content width */
 	--t: 10px;
@@ -75,7 +77,7 @@ a:hover {
 	position: relative;
 }
 h2 {
-	font-size: clamp(46px, 7.2vw, 112px);
+	font-size: var(--h2);
 	line-height: 0.95;
 	font-weight: 720;
 	letter-spacing: -0.035em;
@@ -346,13 +348,10 @@ h4,
 		radial-gradient(circle at 100% 0, #0000 calc(var(--r) - 0.5px), var(--v) var(--r)) 100% 0 / calc(var(--r) + 1px) 100% no-repeat;
 }
 
-/* projects: one white line that snakes from project to project */
+/* projects */
 .blue {
 	background: var(--v);
 	color: var(--onv);
-}
-#projects {
-	--pb: clamp(70px, 9vw, 140px);
 }
 .p {
 	padding-top: clamp(56px, 7.4vw, 112px);
@@ -373,14 +372,14 @@ h4,
 	font-size: clamp(18px, 1.45vw, 21px);
 }
 
-/* the ride: visit line continues beside experience, skills, certifications */
+/* the ride: one line beside the sections, from the Projects stop to the contact section */
 .ride {
 	position: relative;
 }
 .lane {
 	position: absolute;
 	z-index: 1;
-	top: 0;
+	top: calc(var(--pad) + var(--h2) / 2); /* the first stop */
 	bottom: 0;
 	left: calc(50% - var(--cw) / 2 - var(--G));
 	width: var(--t);
@@ -397,7 +396,7 @@ h4,
 	background: #fff;
 }
 .sec {
-	padding: clamp(72px, 8.6vw, 136px) 0;
+	padding: var(--pad) 0;
 }
 .sec h2 {
 	position: relative;
@@ -729,39 +728,17 @@ footer .in > span:last-child {
 		gap: 14px;
 	}
 	.facts {
-		padding: calc(var(--w) * 0.026) 0 calc(var(--w) * 0.07);
+		padding: calc(var(--w) * 0.026) 0 0;
 	}
 	.facts ul {
 		display: grid;
 		grid-template-columns: auto auto auto auto;
 		justify-content: space-between;
 		gap: 28px;
-		padding-right: calc(var(--w) * 0.085);
 	}
 	.facts li span {
 		display: block;
 		max-width: 15.5em;
-	}
-	.facts .flare {
-		left: calc(50% + var(--w) * 0.4375 - var(--t) / 2);
-	}
-	.headrun {
-		position: absolute;
-		top: 0;
-		bottom: 0;
-		left: calc(50% - var(--cw) / 2);
-		right: calc(50% - var(--w) * 0.4375 - var(--t) / 2);
-		border: solid var(--v);
-		border-width: 0 var(--t) var(--t) 0;
-		border-radius: 0 0 calc(var(--w) * 0.055) 0;
-	}
-	.head {
-		position: relative;
-		margin-top: calc(-1 * clamp(52px, 6vw, 92px));
-		padding-top: clamp(52px, 6vw, 92px);
-	}
-	.head h2 {
-		padding-bottom: calc(var(--t) + 22px);
 	}
 }
 @media (min-width: 1000px) and (max-width: 1199px) {
@@ -852,36 +829,17 @@ footer .in > span:last-child {
 		margin-top: 22px;
 	}
 	.key {
-		padding: 26px 0 30px calc(var(--mw) * 0.205 - 24px);
+		padding: 26px 0 30px;
 		display: grid;
 		gap: 18px;
 		max-width: 560px;
 	}
 	.facts {
-		--t: calc(var(--mw) * 0.0462);
-		padding: 0 0 56px;
+		padding: 0;
 	}
 	.facts ul {
-		padding-left: calc(var(--mw) * 0.205 - 24px);
 		display: grid;
 		gap: 18px;
-	}
-	.facts .flare {
-		left: calc(var(--mw) * 0.0923);
-	}
-	.headrun {
-		position: absolute;
-		left: 4px;
-		top: 0;
-		width: calc(var(--mw) * 0.0923);
-		bottom: 0;
-		border: solid var(--v);
-		border-width: 10px 0 0 10px;
-		border-radius: 20px 0 0 0;
-		margin-top: -10px;
-	}
-	.turn {
-		display: none;
 	}
 	.p:first-of-type {
 		padding-top: 30px;
@@ -1000,28 +958,6 @@ footer .in > span:last-child {
 	margin-top: 4px;
 }
 /* projects: one panel each, text beside its diagram */
-#projects {
-	position: relative;
-	padding: clamp(52px, 6vw, 92px) 0 0;
-}
-.rest {
-	position: relative;
-	padding: clamp(30px, 3.4vw, 52px) 0 clamp(10px, 2vw, 30px);
-}
-.rest .lane {
-	top: calc(var(--G) - 1px);
-}
-.turn {
-	position: absolute;
-	z-index: 1;
-	left: calc(50% - var(--cw) / 2 - var(--G));
-	top: calc(100% - var(--t));
-	width: calc(var(--G) + 2px);
-	height: calc(var(--G) + var(--t));
-	border: solid var(--v);
-	border-width: var(--t) 0 0 var(--t);
-	border-radius: var(--G) 0 0 0;
-}
 .p,
 .p:first-of-type {
 	--cut: 26px;
@@ -1155,19 +1091,6 @@ footer .in > span:last-child {
 		width: 18px;
 		border-width: 4px;
 		top: 42px;
-	}
-	.rest .lane {
-		top: 0;
-	}
-	.head {
-		position: relative;
-		padding-top: 64px;
-	}
-	.head h2 {
-		position: relative;
-	}
-	#projects {
-		padding-top: 0;
 	}
 }
 @media (max-width: 599px) {
